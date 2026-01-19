@@ -1,13 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:quiz_app/start_quiz.dart';
+// import 'package:quiz_app/questions.dart';
+import 'package:quiz_app/quiz.dart';
+// import 'package:quiz_app/quiz.dart';
+// import 'package:quiz_app/start_screen.dart';
 
 void main() {
   runApp(
-    MaterialApp(
-      home: Scaffold(
-        backgroundColor: Color.fromARGB(156, 91, 26, 152),
-        body: StartQuiz(),
-      ),
-    ),
+    const Quiz()
   );
 }
