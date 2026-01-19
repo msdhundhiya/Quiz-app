@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:quiz_app/data/qa.dart';
-import 'package:quiz_app/models/Questions.dart';
+import 'package:quiz_app/results_sceen.dart';
 import 'package:quiz_app/question_screen.dart';
 import 'package:quiz_app/start_screen.dart';
 
@@ -21,15 +21,21 @@ class _QuizState extends State<Quiz>{
   }
   void switchScreen(){
     setState(() {
-      selectedAnswer = [];
+      // selectedAnswer = [];
       activeSreen = QuestionScreen(chooseAnswers);
+    });
+  }
+  void restartQuiz(){
+    setState(() {
+      selectedAnswer=[];
+      activeSreen = StartScreen(switchScreen);
     });
   }
   void chooseAnswers(String answer ){
     selectedAnswer.add(answer);
     if(selectedAnswer.length==quizQuestions.length){
       setState(() {
-        activeSreen = StartScreen(switchScreen);
+        activeSreen = ResultsSceen(selectedAnswer,restartQuiz);
       });
     }
   }

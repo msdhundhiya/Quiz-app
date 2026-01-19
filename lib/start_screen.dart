@@ -1,13 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-
 class StartScreen extends StatelessWidget {
-  const StartScreen(this.startQuiz,{super.key});
+  const StartScreen(this.startQuiz, {super.key});
   final void Function() startQuiz;
   @override
   Widget build(BuildContext context) {
-    return Container(
-      child: Center(
+    return Center(
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
@@ -20,12 +18,12 @@ class StartScreen extends StatelessWidget {
             const SizedBox(
               height: 80,
             ),
-           Text(
-                "Answer Random Questions",
-                style: GoogleFonts.lato(
-                color: Colors.white,
+            Text(
+              "Answer Random Questions",
+              style: GoogleFonts.lato(
+                color: Colors.black,
                 fontWeight: FontWeight.bold,
-                fontSize: 20
+                fontSize: 20,
               ),
             ),
             const SizedBox(
@@ -34,11 +32,18 @@ class StartScreen extends StatelessWidget {
             ElevatedButton.icon(
               onPressed: startQuiz,
               icon: const Icon(Icons.arrow_right_alt_outlined),
-              label: const Text("Start quiz"),
+              label:Text(
+                "Start quiz",
+                style: GoogleFonts.lato(
+                  color: Colors.black,
+                  fontWeight: FontWeight.bold,
+                  fontSize: 15,
+                ),
+
+              ),
             ),
           ],
         ),
-      ),
-    );
+      );
   }
 }

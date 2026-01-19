@@ -20,7 +20,7 @@ class Answer extends StatelessWidget {
         answerText,
         textAlign: TextAlign.center,
         style:GoogleFonts.lato(
-                color: Colors.white,
+                color: Colors.black,
                 fontWeight: FontWeight.bold,
                 fontSize: 20
               ),
